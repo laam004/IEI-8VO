@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "g8Q6BzgjpoY=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\alava\\Documents\\ULEAM\\8VO SEMESTRE\\Integracion e Implementacion de Software\\demo\\ApiB\\ApiB.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alava\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\alava\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
